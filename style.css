@@ -43,7 +43,6 @@
     transition: 0.5s;
     color: grey;
     font-family: "Gill Sans", sans-serif;
-
 }
 
 .anchor {
@@ -55,7 +54,7 @@
 
 #navbar ul li a:hover {
     color: #5bc1ac;
-    font-size: 20px;
+
 }
 
 h2 {
@@ -620,7 +619,7 @@ h2:hover {
     height: 125vh;
     width: 100%;
     /* border: 1px solid black; */
-    background: linear-gradient(rgb(120, 120, 140), rgb(176, 176, 103), rgb(157, 127, 132))
+    /* background: linear-gradient(rgb(120, 120, 140), rgb(176, 176, 103), rgb(157, 127, 132)) */
 }
 
 #page6 .HEADING {
@@ -636,8 +635,7 @@ h2:hover {
 #page6 .container17 {
     display: flex;
     justify-content: center;
-    margin-top: 170px;
-
+    margin-top: 110px;
     gap: 30px;
 }
 
@@ -869,6 +867,8 @@ h2:hover {
     padding-top: 10px;
     font-size: 19px;
 }
+
+
 
 #page8 {
     height: 70vh;
@@ -1194,85 +1194,11 @@ h2:hover {
     background-color: #5bc1ac;
 }
 
-/* #bar {
-    position: absolute;
-    z-index: 10;
-    right: 5%;
-    left: 0%;
-    top: 4%;
-    font-size: 28px;
-} */
 
 #check {
     display: none;
     z-index: 199;
 }
 
-@media (max-width:500px) {
-
-    #bar {
-        position: absolute;
-        z-index: 100;
-        right: 5%;
-        left: 0%;
-        top: 4%;
-        font-size: 28px;
-    }
-
-    #navbar div ul {
-        display: none;
-    }
-
-    #navbar .btn {
-        display: none;
-    }
-
-    #check:checked~header #navbar div ul {
-        position: absolute;
-        z-index: 200;
-        display: block;
-        top: 100%;
-        left: 0px;
-        width: 100%;
-        line-height: 30px;
-        /* background-color: white; */
-    }
-
-    #check:checked~header #navbar .btn {
-        position: absolute;
-        z-index: 200;
-        display: block;
-        top: 310%;
-        left: 0px;
-        width: 100%;
-        /* background-color: white; */
-    }
-
-    #page1 .font1 .angle1 i {
-        height: 50px;
-        width: 50px;
-        font-size: 20px;
-    }
-
-    #page2 .heading {
-        font-size: 20px;
-    }
-
-    #page2 .container {
-        display: block;
-    }
 
 
-    #page1 {
-        height: 100vh;
-        width: 100%;
-        background-image: url(girls\ image1.jpg);
-        background-size: 50%;
-        background-repeat: no-repeat;
-        background-size: cover;
-        /* border-bottom-right-radius: 800px; */
-        border-top-right-radius: 20px;
-        border-bottom-right-radius: 20px;
-        padding-top: 390px;
-    }
-}
